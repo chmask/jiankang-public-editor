@@ -1,6 +1,6 @@
 # 见康公众传播AI主编
 
-面向专业内容传播的 Codex Skill-only 插件。0.4.0 新增独立的公众号标题策划，保留公众号与 LinkedIn 的选题、改编、发布包装和复盘，以及多社群用词与语气适配。未指定最终渠道时默认 LinkedIn，保护作者主权、事实边界与身份真实性。
+面向专业内容传播的 Codex Skill-only 插件。0.4.1 开放公众号选题、改编、发布包装和复盘的自动调用。全部 11 个 Skill 均可由宿主按需选择，也可以点名调用。未指定最终渠道时默认 LinkedIn，保护作者主权、事实边界与身份真实性。
 
 [English](README.en.md) · [完整使用手册](docs/usage-manual.md) · [项目页](https://www.ai7habits.com/projects/jiankang-public-editor)
 
@@ -27,7 +27,7 @@
 从固定版本安装：
 
 ```bash
-codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.0
+codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.1
 codex plugin add jiankang-public-editor@jiankang-public-editor
 ```
 
@@ -94,7 +94,7 @@ platform=reddit language=en community=<具体社区或你提供的规则>
 
 作者保留事实、立场、结构、文风和最终表达的决定权。插件不虚构热点、事实、案例、数据、来源、引语或读者反馈，不把相关性写成因果，不为标题效果提高论断强度，不承诺爆款、阅读量或涨粉。
 
-0.4.0 没有远程后端、MCP、账号数据库或平台凭据，不会登录、上传、创建微信草稿或公开发布。Facebook、Instagram、Reddit、朋友圈仅覆盖文字适配，不代表完整渠道策划或绩效模型。网站有限试用仍为公众号范围。英文原稿不由中文专用 Skill 冒充专业审校；不虚构第一人称经历，不判断 AI 生成概率，不提供规避检测的方法，也不模仿在世作者的可识别风格。Codex 宿主和模型服务的数据处理规则各自适用。
+0.4.1 没有远程后端、MCP、账号数据库或平台凭据，不会登录、上传、创建微信草稿或公开发布。Facebook、Instagram、Reddit、朋友圈仅覆盖文字适配，不代表完整渠道策划或绩效模型。网站有限试用仍为公众号范围。英文原稿不由中文专用 Skill 冒充专业审校；不虚构第一人称经历，不判断 AI 生成概率，不提供规避检测的方法，也不模仿在世作者的可识别风格。Codex 宿主和模型服务的数据处理规则各自适用。
 
 ## 开发与验证
 

@@ -3,4 +3,4 @@ interface:
   short_description: "为稳定稿生成准确的标题、摘要、封面文案与转发文字。"
   default_prompt: "为稳定稿生成准确的标题、摘要、封面文案与转发文字。"
 policy:
-  allow_implicit_invocation: false
+  allow_implicit_invocation: true

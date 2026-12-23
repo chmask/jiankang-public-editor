@@ -1,6 +1,6 @@
 {
   "name": "jiankang-public-editor",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "公众号与 LinkedIn 专业传播助理，独立优化公众号标题，并提供 Facebook、Instagram、Reddit 和朋友圈用词语气适配；未指定渠道默认 LinkedIn。",
   "author": {
     "name": "JackyCHEN",

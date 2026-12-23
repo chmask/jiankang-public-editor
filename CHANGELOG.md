@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.1] - 2026-12-23
+
+- Enable implicit invocation for the four WeChat specialists covering planning, adaptation, publication packaging and performance review.
+- Validate all eleven invocation policies and skill identifiers, package versions and bundled documentation.
+- Keep explicit commands, platform routing, editorial rules and publication permissions unchanged.
+
 ## [0.4.0] - 2026-11-20
 
 - Added 公众号标题策划 / gzh-title-strategist as a standalone Skill, bringing the plugin to 11 Skills.

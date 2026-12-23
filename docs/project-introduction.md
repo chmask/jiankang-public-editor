@@ -2,7 +2,7 @@
 title: 见康公众传播AI主编
 slug: jiankang-public-editor
 subtitle: 专业内容传播、公众号标题策划与社群语气适配
-summary: 为公众号与 LinkedIn 提供选题、改编、发布包装和复盘，新增独立的公众号标题诊断、改写与比较；同时适配 Facebook、Instagram、Reddit、朋友圈的用词与语气。
+summary: 为公众号与 LinkedIn 提供选题、改编、发布包装和复盘，提供独立的公众号标题诊断、改写与比较；同时适配 Facebook、Instagram、Reddit、朋友圈的用词与语气。
 coverImage: /projects/jiankang-public-editor/cover.png
 projectStatus: Open Source Beta
 category: AI Writing Tools
@@ -10,11 +10,11 @@ role: Product Director & Builder
 language: zh
 tags: [Codex Plugin, 微信公众号, 标题策划, LinkedIn, 英文写作, 社群语气, 内容传播, 开源]
 githubUrl: https://github.com/chmask/jiankang-public-editor
-documentationUrl: https://github.com/chmask/jiankang-public-editor/blob/v0.4.0/docs/usage-manual.md
+documentationUrl: https://github.com/chmask/jiankang-public-editor/blob/v0.4.1/docs/usage-manual.md
 demoUrl: /projects/writing-tools/try?product=jiankang-public-editor
-seoTitle: 见康公众传播AI主编 0.4.0｜新增独立公众号标题策划
+seoTitle: 见康公众传播AI主编 0.4.1｜11 个技能均支持自动调用
 seoDescription: 开源 Codex 插件，含十一个 Skill。独立诊断、改写和比较公众号标题，不改正文；保留 LinkedIn 专业传播与多社群语气适配。未指定渠道默认 LinkedIn。
-geoSummary: 见康公众传播AI主编 0.4.0 是开源 Codex Skill-only 插件，共十一个 Skill：传播统筹、五个公众号 Skill、四个 LinkedIn Skill 和社群语气适配。新增公众号标题策划 gzh-title-strategist，可独立诊断、生成、改写、比较与排序标题，不改正文；统筹识别公众号标题任务后自动调用，完整发布包仍走发布包装。未指定渠道默认 LinkedIn，外发未指定语言默认英文，明确公众号则默认中文。Facebook、Instagram、Reddit、朋友圈仅覆盖文字适配；网页试用仍只提供四个公众号固定适配器，尚无独立标题入口，不提供账号连接或自动发布。
+geoSummary: 见康公众传播AI主编 0.4.1 是开源 Codex Skill-only 插件，共十一个 Skill：传播统筹、五个公众号 Skill、四个 LinkedIn Skill 和社群语气适配。公众号标题策划 gzh-title-strategist，可独立诊断、生成、改写、比较与排序标题，不改正文；统筹识别公众号标题任务后自动调用，完整发布包仍走发布包装。未指定渠道默认 LinkedIn，外发未指定语言默认英文，明确公众号则默认中文。Facebook、Instagram、Reddit、朋友圈仅覆盖文字适配；网页试用仍只提供四个公众号固定适配器，尚无独立标题入口，不提供账号连接或自动发布。
 ---
 
 ## 项目是什么
@@ -134,7 +134,7 @@ LinkedIn 发布包装采用双向检查：正文的核心判断、依据和限�
 
 插件没有独立远程后端和账号数据库，不会自行保存账号长期档案，也不会自动登录、上传或发布到微信公众号、LinkedIn 或其他社群。稿件仍在当前 Codex 任务环境中处理，模型服务与 Codex 自身的数据处理规则另行适用。即使未来增加 MCP 或网站连接层，读取、修改、上传、创建草稿和公开发布仍是彼此独立的权限，必须逐项获得授权。
 
-## 0.4.0 的边界
+## 0.4.1 的边界
 
 公众号和 LinkedIn 保留完整的四阶段编辑流程；LinkedIn 支持动态帖、长文、配套帖及 Newsletter 单期。Facebook、Instagram、Reddit 和朋友圈只支持已有文字的语言与轻量适配，不提供这些渠道的完整选题、发布包或绩效模型。语气适配不是全渠道运营，也不代替发布前的平台与社区规则核验。
 
@@ -142,6 +142,6 @@ LinkedIn 发布包装采用双向检查：正文的核心判断、依据和限�
 
 ## 开源与路线
 
-项目以独立仓库开源：[GitHub](https://github.com/chmask/jiankang-public-editor)。[0.4.0](https://github.com/chmask/jiankang-public-editor/releases/tag/v0.4.0) 在既有专业传播与社群语气能力之外，增加可单独调用的公众号标题策划。安装、升级和十一个 Skill 的用法见[0.4.0 用户手册](https://github.com/chmask/jiankang-public-editor/blob/v0.4.0/docs/usage-manual.md)。插件结构检查不等于专业质量认证，实际使用仍需作者审阅。
+项目以独立仓库开源：[GitHub](https://github.com/chmask/jiankang-public-editor)。[0.4.1](https://github.com/chmask/jiankang-public-editor/releases/tag/v0.4.1) 开放了公众号选题、改编、发布包装和复盘的自动调用。安装、升级和十一个 Skill 的用法见[0.4.1 用户手册](https://github.com/chmask/jiankang-public-editor/blob/v0.4.1/docs/usage-manual.md)。插件结构检查不等于专业质量认证，实际使用仍需作者审阅。
 
 后续版本将依次探索可审阅的账号档案、系列选题与内容日历、多篇文章的结构化复盘，以及经明确授权的 MCP 或网站连接层。

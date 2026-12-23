@@ -1,6 +1,12 @@
 # 见康公众传播AI主编使用手册
 
-适用版本：`0.4.0`
+适用版本：`0.4.1`
+
+## 0.4.1 公众号四个入口支持自动调用
+
+直接描述平台、现有材料和任务即可。例如“这篇公众号文章已经定稿，请给标题、摘要和封面文字，不改正文”。选题立意、渠道改编、发布包装、传播复盘和其余七个入口均允许自动选择，原有显式调用名也继续有效。
+
+宿主负责决定是否调用。核对时在新对话中检查实际读取的技能与交付结果。仅在目录中看到名称，不能证明某次请求已触发该技能。发布和账号操作仍需单独授权。
 
 ## 0.4.0 新增：公众号标题策划
 
@@ -39,7 +45,7 @@ $orchestrate-public-communication
 
 上游附带五账号历史统计，但未提供可复核的逐篇数据，本项目未独立验证，不把它当你的账号基线或效果承诺。完整策略中的分数只是编辑判断。
 
-下方公开安装命令已固定到 v0.4.0；旧版用户按“从旧版升级”步骤刷新市场和插件，安装后新建对话加载。网页试用暂未加入独立标题入口，需安装 Codex 插件使用。
+下方公开安装命令已固定到 v0.4.1；旧版用户按“从旧版升级”步骤刷新市场和插件，安装后新建对话加载。网页试用暂未加入独立标题入口，需安装 Codex 插件使用。
 
 ## 0.3.0 社群语气更新
 
@@ -117,7 +123,7 @@ LinkedIn 可用形式：post、article、companion_post、newsletter（仅单期
 从固定发布版本安装：
 
 ```bash
-codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.0
+codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.1
 codex plugin add jiankang-public-editor@jiankang-public-editor
 ```
 
@@ -125,7 +131,7 @@ codex plugin add jiankang-public-editor@jiankang-public-editor
 
 ```bash
 codex plugin marketplace remove jiankang-public-editor
-codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.0
+codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.1
 codex plugin add jiankang-public-editor@jiankang-public-editor
 ```
 
@@ -291,6 +297,6 @@ Skill 负责让 Codex采用专业规则进行判断；MCP 更适合连接数据�
 
 ## 10. 能力边界
 
-0.4.0 保留微信公众号、LinkedIn 专业内容能力和多社群文字适配，新增独立公众号标题策划。LinkedIn 支持 Newsletter 单期，不包括订阅体系运营。Facebook、Instagram、Reddit、朋友圈没有完整策划、发布或绩效模型。书稿、论文、公文、小说、广告投放、社群运营和全渠道增长不属于完整支持范围。书稿编辑优先使用中文作家AI助理；英文原稿不交由中文专用 Skill 冒充英文专业审校。其他体裁可以得到有限建议，但不能强行套用渠道标准。
+0.4.1 支持微信公众号、LinkedIn 专业内容、社群文字适配和独立公众号标题策划。LinkedIn 支持 Newsletter 单期，不包括订阅体系运营。Facebook、Instagram、Reddit、朋友圈没有完整策划、发布或绩效模型。书稿、论文、公文、小说、广告投放、社群运营和全渠道增长不属于完整支持范围。书稿编辑优先使用中文作家AI助理；英文原稿不交由中文专用 Skill 冒充英文专业审校。其他体裁可以得到有限建议，但不能强行套用渠道标准。
 
 首版没有账号历史档案、自动数据导入、内容日历、图片生成、微信草稿创建和发布能力。这些功能只有在后续版本真实实现、验证并说明隐私与授权方式后才会进入产品介绍。

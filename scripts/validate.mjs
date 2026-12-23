@@ -24,7 +24,9 @@ const manifest = JSON.parse(
   await readFile(new URL("../plugins/jiankang-public-editor/.codex-plugin/plugin.json", import.meta.url), "utf8"),
 );
 assert.equal(manifest.name, "jiankang-public-editor");
-assert.equal(manifest.version, "0.4.0");
+const pkg = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8"));
+assert.equal(manifest.version, "0.4.1");
+assert.equal(manifest.version, pkg.version, "package and plugin versions must match");
 assert.equal(manifest.repository, "https://github.com/chmask/jiankang-public-editor");
 assert.equal(manifest.homepage, "https://www.ai7habits.com/projects/jiankang-public-editor");
 
@@ -35,9 +37,28 @@ assert.equal(marketplace.name, "jiankang-public-editor");
 assert.equal(marketplace.plugins[0].name, manifest.name);
 assert.equal(marketplace.plugins[0].source.path, "./plugins/jiankang-public-editor");
 
+const pluginRoot = new URL("../plugins/jiankang-public-editor/", import.meta.url);
 for (const skill of skills) {
-  await exists(`../plugins/jiankang-public-editor/skills/${skill}/SKILL.md`);
-  await exists(`../plugins/jiankang-public-editor/skills/${skill}/agents/openai.yaml`);
+  const dir = new URL(`skills/${skill}/`, pluginRoot);
+  const spec = await readFile(new URL("SKILL.md", dir), "utf8");
+  const config = await readFile(new URL("agents/openai.yaml", dir), "utf8");
+  const frontMatter = spec.split(/^---\s*$/m)[1] ?? "";
+  assert.equal(frontMatter.match(/^name: (.+)$/m)?.[1], skill, `${skill}: mismatched skill name`);
+  assert.match(frontMatter, /^description: \S.+$/m, `${skill}: missing description`);
+  // These small manifests use a two-space, top-level policy mapping.
+  const lines = config.split(/\r?\n/);
+  const policies = lines.filter(line => /^policy\s*:/.test(line));
+  assert.equal(policies.length, 1, `${skill}: expected one policy`);
+  const index = lines.indexOf(policies[0]);
+  const invocation = lines.filter(line => /^\s*allow_implicit_invocation\s*:/.test(line));
+  assert.equal(invocation.length, 1, `${skill}: ambiguous invocation policy`);
+  assert.match(invocation[0], /^  allow_implicit_invocation: true\s*$/, `${skill}: implicit invocation disabled`);
+  assert.equal(lines[index + 1], invocation[0], `${skill}: expected invocation under policy`);
+}
+for (const name of ["usage-manual.md", "project-archive.md"]) {
+  const source = await readFile(new URL(`../docs/${name}`, import.meta.url), "utf8");
+  assert.equal(await readFile(new URL(`docs/${name}`, pluginRoot), "utf8"), source,
+    `${name}: bundled documentation differs`);
 }
 await exists("../plugins/jiankang-public-editor/references/linkedin-quality.md");
 await exists("../plugins/jiankang-public-editor/references/social-language.md");
