@@ -1,9 +1,16 @@
 ---
 name: adapt-social-language
-description: Use when adapting existing outward-facing copy to the vocabulary and tone of LinkedIn, Facebook, Instagram, Reddit or WeChat Moments, including English contractions, jargon and community-specific language.
+description: Use when adapting existing outward-facing copy to the vocabulary and tone of LinkedIn, Facebook, Instagram, Reddit or WeChat Moments, including English contractions, jargon and community-specific language. Open via the exact host-provided location, never a guessed path.
 ---
 
 # 社群语气适配
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+核对语言、语气、虚构属性、人称和数字。只要正文就只交可复制正文。
+
 
 先完整读取 `../../references/social-language.md`，按其中的渠道起点、社区核验和用词判断执行。这是已有文字的语体适配，不是凭空起草、全渠道运营、数据复盘或外部发布。
 

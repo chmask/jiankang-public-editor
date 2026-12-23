@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.2] - 2026-12-23
+
+统一按宿主提供的位置读取文件，补齐发布材料、模拟数据标识和改编说明。快捷提示精简到三条。
+
 ## [0.4.1] - 2026-12-23
 
 - Enable implicit invocation for the four WeChat specialists covering planning, adaptation, publication packaging and performance review.

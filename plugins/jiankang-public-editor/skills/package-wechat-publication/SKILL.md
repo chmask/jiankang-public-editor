@@ -1,11 +1,18 @@
 ---
 name: package-wechat-publication
-description: Use when a stable WeChat Official Account draft needs accurate titles, a digest, cover copy, an ending action, or social sharing copy without broad body rewriting.
+description: Use when a stable WeChat Official Account draft needs accurate titles, a digest, cover copy, an ending action, or social sharing copy without broad body rewriting. Open via the exact host-provided location, never a guessed path.
 ---
 
 # 发布包装
 
-围绕稳定稿生成能够由正文兑现的发布组件。每次读取 `references/publication-package.md`；需要生成或比较标题、摘要与开篇时，再读取 `references/title-and-opening.md`。
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+每次开始先一起完整读取 references/publication-package.md 和 references/title-and-opening.md，缺一不可。逐项核对用户列出的组件，另列确认事项，保持定稿不变。
+
+
+围绕稳定稿生成能够由正文兑现的发布组件。
 
 本 Skill 保留整套组件中的少量标题及备选，不自动另开完整标题策略流程。用户只要公众号标题的诊断、改写、比较或排序时，使用独立的“公众号标题策划” `gzh-title-strategist`（`../gzh-title-strategist/SKILL.md`），不生成发布包；同一轮仍只执行一个主 Skill。
 

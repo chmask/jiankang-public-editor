@@ -1,9 +1,16 @@
 ---
 name: gzh-title-strategist
-description: Use when a Chinese WeChat Official Account article needs title diagnosis, generation, rewriting, comparison, ranking, or title-specific review with supplied account data; not for LinkedIn headlines or a complete publication package.
+description: Use when a Chinese WeChat Official Account article needs title diagnosis, generation, rewriting, comparison, ranking, or title-specific review with supplied account data; not for LinkedIn headlines or a complete publication package. Open via the exact host-provided location, never a guessed path.
 ---
 
 # 公众号标题策划
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+只比较已有标题时明确推荐和正文依据，遵守候选范围。生成新标题时先读 references/content-types.md。
+
 
 > 改编自 liucongg/liucong-skills 的同名 Skill，Apache-2.0；见 [UPSTREAM.md](UPSTREAM.md)。见康版修改了输出规模、诊断模式、平台路由和历史数据边界。
 

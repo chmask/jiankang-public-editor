@@ -1,8 +1,15 @@
 ---
 name: package-linkedin-publication
-description: Prepare content-supported LinkedIn publication components in English, jointly checking platform form, professional reader needs and the stable draft's actual claims.
+description: Prepare content-supported LinkedIn publication components in English, jointly checking platform form, professional reader needs and the stable draft's actual claims. Open via the exact host-provided location, never a guessed path.
 ---
 # LinkedIn 发布包装
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+逐项交付所需组件，之后单列适配记录（Adaptation notes，写收益与代价）和作者确认项（Author checks，含待补链接等）。简洁要求也保留两项，没有待确认内容时写明。
+
 先完整读取 ../../references/linkedin-quality.md。
 发布组件的用词与语气同时按 ../../references/social-language.md 的 LinkedIn 分支检查；这些参考是本 Skill 的质量规则，不另起第二个主 Skill，不为包装效果提高事实强度。
 基于稳定正文进行平台与内容双向优化。先确定形式、作者/机构发布身份、读者与目的；不能把 post、article 与 Newsletter 套成同一发布包。

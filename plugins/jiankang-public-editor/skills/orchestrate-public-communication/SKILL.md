@@ -1,9 +1,16 @@
 ---
 name: orchestrate-public-communication
-description: Use when coordinating professional WeChat or LinkedIn content, optimizing a WeChat article title, or adapting outward-facing copy to the language and tone of LinkedIn, Facebook, Instagram, Reddit or WeChat Moments.
+description: Coordinate multi-channel communication, decide the next editorial stage or route ambiguous publication requests. For a single clear task prefer its specialist. Open via the exact host-provided location, never a guessed path.
 ---
 
 # 传播统筹
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+先读当前目录下的 references/publication-workflow.md。跨平台先说明顺序、第一步、缺口及各平台交付范围，再读所选主项。只要计划就不写稿。
+
 
 用户只需说明平台、内容和目标；你负责判断平台、语言、形式和当前阶段，加载并执行一个主 Skill。
 

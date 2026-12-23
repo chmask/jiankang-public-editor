@@ -1,9 +1,16 @@
 ---
 name: adapt-writing-for-wechat
-description: Use when stable Chinese prose, a book excerpt, speech, research note, or professional article needs conservative adaptation for WeChat Official Account reading.
+description: Use when stable Chinese prose, a book excerpt, speech, research note, or professional article needs conservative adaptation for WeChat Official Account reading. Open via the exact host-provided location, never a guessed path.
 ---
 
 # 渠道改编
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+改稿时完整读完三份参考。分列诊断、清稿、风险，逐句复核数字、限定和语病。
+
 
 在事实、原意和作者声纹不变的前提下，处理公众号读者的进入方式、信息顺序、解释密度、段落节奏与收束。每次读取 `references/voice-and-evidence-boundaries.md`；需要调整正文时，再读取 `references/mobile-reading.md` 和 `references/wechat-layout.md`。
 

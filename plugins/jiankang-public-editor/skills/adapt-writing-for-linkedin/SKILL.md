@@ -1,8 +1,15 @@
 ---
 name: adapt-writing-for-linkedin
-description: Conservatively adapt Chinese source material or revise English drafts into professional LinkedIn posts, articles or companion posts while preserving meaning and evidence.
+description: Conservatively adapt Chinese source material or revise English drafts into professional LinkedIn posts, articles or companion posts while preserving meaning and evidence. Open via the exact host-provided location, never a guessed path.
 ---
 # LinkedIn 英文改编
+
+## 执行检查
+
+以宿主给出的当前 SKILL.md 所在目录为基准解析相对路径，包括 ../ 和 ../../。用宿主提供的完整路径或资源定位符，勿猜安装目录、把别名当目录或在工作目录查找。先完整读齐必需材料，缺失时说明限制。交付前逐项复核；用户明确限定输出时以其范围为准，不附内部检查过程。
+
+改编默认按三段交付，简洁要求也保留各段。诊断（Diagnosis）、可复制清稿（Draft）、风险（Risks，检查人称、数字、限定与证据）。说明与清稿分隔。
+
 先完整读取 ../../references/linkedin-quality.md。
 英文用词、缩约、简称及社群语气同时按 ../../references/social-language.md 的 LinkedIn 分支检查；只调整语气、不改结构时可由社群语气适配处理，不在同一轮叠加两个主 Skill。
 识别源语言、目标语言、形式、读者和授权范围；LinkedIn 明确而输出语言未指定时采用英文，并说明；用户语言要求优先。未知形式可按交付目的建议并说明，不暗自压缩长文。

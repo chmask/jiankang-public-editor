@@ -1,13 +1,13 @@
 # Jiankang Public Communication Editor
 
-Version 0.4.1 is an independent Codex Skill-only plugin for professional communication. It enables automatic selection for WeChat Official Account planning, adaptation, publication packaging and performance review. All eleven skills support both implicit and explicit invocation. The host chooses which skill to use for each request.
+Version 0.4.2 is an independent Codex Skill-only plugin for professional communication. It enables automatic selection for WeChat Official Account planning, adaptation, publication packaging and performance review. All eleven skills support both implicit and explicit invocation. The host chooses which skill to use for each request.
 
 There are eleven Skills: one orchestrator, five WeChat specialists, four LinkedIn specialists and social language adaptation. Each stage uses one main Skill.
 
 ## Install or update
 
 ```bash
-codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.1
+codex plugin marketplace add chmask/jiankang-public-editor --ref v0.4.2
 codex plugin add jiankang-public-editor@jiankang-public-editor
 ```
 

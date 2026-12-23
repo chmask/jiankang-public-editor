@@ -25,7 +25,7 @@ const manifest = JSON.parse(
 );
 assert.equal(manifest.name, "jiankang-public-editor");
 const pkg = JSON.parse(await readFile(new URL("../package.json", import.meta.url), "utf8"));
-assert.equal(manifest.version, "0.4.1");
+assert.equal(manifest.version, "0.4.2");
 assert.equal(manifest.version, pkg.version, "package and plugin versions must match");
 assert.equal(manifest.repository, "https://github.com/chmask/jiankang-public-editor");
 assert.equal(manifest.homepage, "https://www.ai7habits.com/projects/jiankang-public-editor");
@@ -37,10 +37,23 @@ assert.equal(marketplace.name, "jiankang-public-editor");
 assert.equal(marketplace.plugins[0].name, manifest.name);
 assert.equal(marketplace.plugins[0].source.path, "./plugins/jiankang-public-editor");
 
+assert.ok(Array.isArray(manifest.interface.defaultPrompt));
+assert.ok(manifest.interface.defaultPrompt.length >= 1 && manifest.interface.defaultPrompt.length <= 3);
 const pluginRoot = new URL("../plugins/jiankang-public-editor/", import.meta.url);
 for (const skill of skills) {
   const dir = new URL(`skills/${skill}/`, pluginRoot);
   const spec = await readFile(new URL("SKILL.md", dir), "utf8");
+  assert.match(spec, /以宿主给出的当前 SKILL\.md 所在目录/);
+  for (const [ref] of spec.matchAll(/(?:\.\.\/)*references\/[a-z-]+\.md/g)) {
+    const file = new URL(ref, dir);
+    assert.ok(file.href.startsWith(pluginRoot.href), ref);
+    assert.ok((await readFile(file, "utf8")).trim(), ref);
+  }
+  const checklist = spec.split("## 执行检查")[1].split("\n\n")[2];
+  if (skill.startsWith("review-")) assert.match(checklist, /模拟数据.*Synthetic data.*分母/);
+  if (skill === "package-wechat-publication") assert.match(checklist, /publication-package\.md.*title-and-opening\.md.*缺一不可/);
+  if (skill === "adapt-writing-for-linkedin") assert.match(checklist, /Diagnosis.*Draft.*Risks/);
+  if (skill === "package-linkedin-publication") assert.match(checklist, /Adaptation notes.*Author checks/);
   const config = await readFile(new URL("agents/openai.yaml", dir), "utf8");
   const frontMatter = spec.split(/^---\s*$/m)[1] ?? "";
   assert.equal(frontMatter.match(/^name: (.+)$/m)?.[1], skill, `${skill}: mismatched skill name`);
